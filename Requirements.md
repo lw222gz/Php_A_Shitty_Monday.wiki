@@ -11,4 +11,4 @@ Here is a list of requirements:
 
 Requirement updates:
 - A title can be added to a post. The title will be shown in all caps and also stored in the DB.
-- New Lines in a string gets a break tag.
+- Empty lines in the messages are saved and break tags will be representing those empty lines.

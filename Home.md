@@ -9,3 +9,6 @@ Possible changes to the login system will be noted here in the wiki so they can 
 [Requirements](https://github.com/lw222gz/Php_A_Shitty_Monday/wiki/Requirements)
 
 [Changes done to assignment 4 code](https://github.com/lw222gz/Php_A_Shitty_Monday/wiki/Changes-to-cloned-code-from-assignment-4)
+
+Github problem report: 
+So today I had some problems with github, for some reason when I tried to use git push, pull etc. the terminal in c9.io told me "Failed to connect to github.com port 443: Connection refused" so after about 2 hours of googling and trying to fixing the problem (tho I probably ended up making it worse), I honestly just rage quit. I downloaded the project folder from c9 and put it in a new repo, this repo. So this is my current repo for the project. Why I'm saying this is because if you look at the activity for this repo it's basicly one big spike with few commits. If there is intrest for the examiner to look at my commits and activites up to the 20/10 -15 please go to my previous [repository.](https://github.com/lw222gz/1DV608_lw222gz_A_Shitty_Monday) 

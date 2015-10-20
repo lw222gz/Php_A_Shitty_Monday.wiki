@@ -1,0 +1,19 @@
+Here is a list of test cases:
+
+|Testcases|How to test|Status|
+|----|-------|------|
+|1-View posts|All the current posts in the database are shown to an inlogged user. Can be tested by viewing current data in the database and see if all posts are there.|Passed|
+|2-Can create a post|A created post should show up on the main page when submitting it.|Not tested yet|
+|3-Posts images|If a post has a image that image should be just for that specific post. Test by uploading diffrent images to different posts.|Not tested yet|
+|4-Deleted|After a certain deadline(1 week) the post and it's data is deleted(text and image). Test by setting the deadline time in the code to 1-2 minutes to see if it works.|Passed|
+|5-Verification test|Make sure that when an account has been verified the user CAN loggin, otherwise a message should show that their account is not yet verified.|Not tested yet|
+|6-Upvote test|A user can only upvote or downvote a post ONCE.|Not tested yet|
+
+Here is a list of test reports be and their results.
+
+|Test reports|Description|Status|Date of report|
+|-----------|-----------|------|--------------|
+|1-The awkward moment|So as I was finishing up for the day, just git commited and pushed, I was describing what you could do in my application to a friend, and as I came to the part of writing a post I realised that I forgot to stirp the text of HTML-tags, therefore you could literally write a script in the textarea that could wipe out the db or make the entire site crash. Luckily my friends left me some reminders for me by filling the post wall with style-tags to make it all pink and linking in images/ gifs of spiders and cats. Will be first thing I fix towmorrow.|Chaos|13/10-15|
+|2-(UPDATE)The awkward moment|This is now fixed. I do the strip_tags on all given data.|Passed|14/10-15|
+|3-Deleted|Tested my delete query, and it works perfectly. Tested it by firstly setting so that it would delete any day old post, and then set a random post I've made to yesterdays date and then update the page so the function would run.|Passed|14/10-15|
+|4-View Posts|All posts can be viewed, also I made it today so that when you register you have to give a display name, that being the name that is now being shown when you do a post. This has been tested successfully.|Passed|14/10-15|

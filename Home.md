@@ -8,4 +8,4 @@ Possible changes to the login system will be noted here in the wiki so they can 
 
 [Requirements](https://github.com/lw222gz/1DV608_lw222gz_A_Shitty_Monday/wiki/Requirements)
 
-[Changes done to assignment 4 code](https://github.com/lw222gz/1DV608_lw222gz_A_Shitty_Monday/wiki/Changes-to-cloned-code-from-assignment-4)
+[Changes done to assignment 4 code](https://github.com/lw222gz/Php_A_Shitty_Monday/wiki/Changes-to-cloned-code-from-assignment-4)

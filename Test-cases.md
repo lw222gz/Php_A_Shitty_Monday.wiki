@@ -19,3 +19,4 @@ Here is a list of test reports be and their results.
 |(4)4-Deleted|Tested my delete query, and it works perfectly. Tested it by firstly setting so that it would delete any day old post, and then set a random post I've made to yesterdays date and then update the page so the function would run.|Passed|14/10-15|
 |5-View Posts|All posts can be viewed, also I made it today so that when you register you have to give a display name, that being the name that is now being shown when you do a post. This has been tested successfully.|Passed|14/10-15|
 |(3)6-Posts images|I've made it so if you upload an image with the name of an already existing image, that image gets a unique modifier. This has been tested successfully. Tho images does not get removed after 1 weeks time atm. This is next on my list.|Passed|22/10-15|
+|(4)7- Deleted|Images now also get deleted when 1 week old. Or well technically they get deleted when there is no url to them in the DB.|Passed|23/10-15|

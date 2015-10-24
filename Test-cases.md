@@ -6,7 +6,7 @@ Here is a list of test cases:
 |2-Can create a post|A created post should show up on the main page when submitting it.|Passed|
 |3-Posts images|If a post has a image that image should be just for that specific post. Test by uploading diffrent images to different posts.|Passed|
 |4-Deleted|After a certain deadline(1 week) the post and it's data is deleted(text and image). Test by setting the deadline time in the code to 1-2 minutes to see if it works.|Passed|
-|5-Verification test|Make sure that when an account has been verified the user CAN loggin, otherwise a message should show that their account is not yet verified.|Not tested yet|
+|5-Verification test|Make sure that when an account has been verified the user CAN loggin, otherwise a message should show that their account is not yet verified.|Partially|
 |6-Upvote test|A user can only upvote or downvote a post ONCE.|Not tested yet|
 
 Here is a list of test reports be and their results.

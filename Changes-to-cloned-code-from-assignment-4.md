@@ -7,3 +7,5 @@ Here are changes that was made to the assignment 4 code:
 - No longer useing the .bin for user storage, also move all of that to a db.
 
 - Email verification for the registration of a new account.
+
+- If a user just registered, instead of getting the login view they get a message informing about the email verification.

@@ -4,11 +4,6 @@ Here you can find the requirements list and test specification, ****tho I must i
 
 Possible changes to the login system will be noted here in the wiki so they can be found easier for the examiner so that person don't have to go through all the code again.
 
-**Project vision:** So it's the start week of the project and this morning I was still unsure what to do for a project in the course. I had some ideas but they felt overwhelming to accomplish within the time span. But as I was brushing my teeth a really horrible Monday morning I realized, "Hey, wonder if my Monday morning really is THAT bad?". Since Monday mornings are generally seen as the toughest part of the week, tired from staying up late or done some chores during the weekend, most people end up tired and everything just seems so much worse. So my idea was to make it a little bit brighter, well, for most people at least. 
-
-And the application idea came to my head to build as site where people could post their horrible Monday mornings, or any typical situation you really hate having on the mornings. And to actually see who has it the worst. So people would be able to see what other people posts and "upvote" their story. A story should be able to have an image linked to it just to get that extra feel of other peoples miserable stories. 
-
-And then I obviously had to ask myself "Why? What's the main purpose of this?" and the answer I gave myself was that we all have those moments we do something real clumsy like accidentally shoving our breakfast of the table and end up having a horrible mess on the floor that the cat comes and eats up and then pukes up on the carpet in the living room. And when we can share those moments with other people and have a laugh, it makes it SO much easier to not get down about it. Otherwise stuff like that can ruin your day. 
 
 [Test cases](https://github.com/lw222gz/Php_A_Shitty_Monday/wiki/Test-cases)
 

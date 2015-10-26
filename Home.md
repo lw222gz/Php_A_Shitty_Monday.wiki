@@ -4,6 +4,8 @@ Here you can find the requirements list and test specification, ****tho I must i
 
 Possible changes to the login system will be noted here in the wiki so they can be found easier for the examiner so that person don't have to go through all the code again.
 
+**Project vision:**
+
 [Test cases](https://github.com/lw222gz/Php_A_Shitty_Monday/wiki/Test-cases)
 
 [Requirements](https://github.com/lw222gz/Php_A_Shitty_Monday/wiki/Requirements)

@@ -6,7 +6,7 @@ Here is a list of test cases:
 |2-Can create a post|A created post should show up on the main page when submitting it.|Passed|
 |3-Posts images|If a post has a image that image should be just for that specific post. Test by uploading diffrent images to different posts.|Passed|
 |4-Deleted|After a certain deadline(1 week) the post and it's data is deleted(text and image). Test by setting the deadline time in the code to 1-2 minutes to see if it works.|Passed|
-|5-Verification test|Make sure that when an account has been verified the user CAN loggin, otherwise a message should show that their account is not yet verified.|Partially|
+|5-Verification test|Make sure that when an account has been verified the user CAN loggin, otherwise a message should show that their account is not yet verified.|Passed|
 |6-Upvote test|A user can only upvote or downvote a post ONCE.|Not tested yet|
 
 Here is a list of test reports be and their results.
@@ -21,3 +21,4 @@ Here is a list of test reports be and their results.
 |6(3)-Posts images|I've made it so if you upload an image with the name of an already existing image, that image gets a unique modifier. This has been tested successfully. Tho images does not get removed after 1 weeks time atm. This is next on my list.|Passed|22/10-15|
 |7(4)- Deleted|Images now also get deleted when 1 week old. Or well technically they get deleted when there is no url to them in the DB.|Passed|23/10-15|
 |8(5)-Verification Test|I have tested the verification function and it works, tho I had to paste the verification url manually into the webbrowser becuase cloud9 doesnt allow outgoing mails to be sent. I will be testing the email part aswell (hopefully) towmorrw on the live page.|Partially|24/10-15|
+|9(5)-Verification Test|An email is successfully sent by the webhotel, abit slow but in the end it all works.|Passed|26/10-15|

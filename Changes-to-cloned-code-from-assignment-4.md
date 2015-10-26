@@ -5,3 +5,5 @@ Here are changes that was made to the assignment 4 code:
 - Removed the DateTimeView for it had no purpose in this application
 
 - No longer useing the .bin for user storage, also move all of that to a db.
+
+- Email verification for the registration of a new account.

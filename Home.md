@@ -4,7 +4,7 @@ Here you can find the requirements list and test specification, ****tho I must i
 
 Possible changes to the login system will be noted here in the wiki so they can be found easier for the examiner so that person don't have to go through all the code again.
 
-**Project vision:**
+**Project vision:** So it's the start week of the project and this morning I was still unsure what to do for a project in the course. I had some ideas but they felt overwhelming to accomplish within the time span. But as I had a reall though
 
 [Test cases](https://github.com/lw222gz/Php_A_Shitty_Monday/wiki/Test-cases)
 

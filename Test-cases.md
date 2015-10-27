@@ -22,3 +22,5 @@ Here is a list of test reports be and their results.
 |7(4)- Deleted|Images now also get deleted when 1 week old. Or well technically they get deleted when there is no url to them in the DB.|Passed|23/10-15|
 |8(5)-Verification Test|I have tested the verification function and it works, tho I had to paste the verification url manually into the webbrowser becuase cloud9 doesnt allow outgoing mails to be sent. I will be testing the email part aswell (hopefully) towmorrw on the live page.|Partially|24/10-15|
 |9(5)-Verification Test|An email is successfully sent by the webhotel, abit slow but in the end it all works.|Passed|26/10-15|
+|10(5)-Verification Test|Found out today that mail() works kinda shady on the freewebhosting, it doesnt allways send an email to a user. And since I do not have a re-send email function this could prove troublesome. Too late to do anything now.|Works at times|27/10-15|
+|11(UPDATE)(3)-Posts images|I changed how the image naming works, it now gets a random md5(time()) name instead of the original name because I noticed a bugg when you uploaded a picture with a space in it's name.|Passed|27/10-15|
